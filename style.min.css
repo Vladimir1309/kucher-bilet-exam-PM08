@@ -23,8 +23,12 @@
   flex-direction: column;
   align-items: center;
   /* justify-content: space-between; */
-  background-image: url("/media/start-screen-gradient-background.png"),
+  background-image:
+    url("/media/start-screen-gradient-background.png"),
     url("/media/start-screen-background.png");
+  background-position:
+    center,
+    0px;
   img {
     /* margin-left: 502px;
         margin-top: 180px; */
@@ -38,12 +42,12 @@
     width: 1100px;
 
     > div:first-of-type {
-        display: flex;
-        flex-direction: column;
+      display: flex;
+      flex-direction: column;
     }
 
     > div:last-of-type {
-        gap: 35px;
+      gap: 35px;
     }
   }
   .textPuppy {
