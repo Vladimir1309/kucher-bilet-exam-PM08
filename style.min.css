@@ -5,9 +5,10 @@
 
 :root {
   --color-light-xl: rgba(255, 255, 255, 1);
+  --color-light-s: #fafafa;
   --color-dark-s: rgba(205, 205, 205, 1);
-  --color-primary: rgba(241, 205, 179, 1);
   --color-dark-3xl: rgba(41, 41, 41, 1);
+  --color-primary: rgba(241, 205, 179, 1);
 }
 
 /* body {
@@ -26,9 +27,7 @@
   background-image:
     url("/media/start-screen-gradient-background.png"),
     url("/media/start-screen-background.png");
-  background-position:
-    center,
-    0px;
+  background-position: center, 0px;
   img {
     /* margin-left: 502px;
         margin-top: 180px; */
@@ -39,17 +38,52 @@
   header {
     display: flex;
     justify-content: space-between;
-    width: 1100px;
+    width: 1200px;
+    margin-top: 30px;
 
     > div:first-of-type {
       display: flex;
       flex-direction: column;
+
+      > span:first-of-type {
+        color: var(--color-primary);
+        margin-bottom: 10px;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-size: 32px;
+      }
+
+      > span:last-of-type {
+        color: var(--color-light-xl);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 13px;
+        letter-spacing: 10%;
+      }
     }
 
     > div:last-of-type {
-      gap: 35px;
+      /* gap: 35px; */
+      color: var(--color-dark-s);
+      font-family: Arial, Helvetica, sans-serif;
+
+      > span {
+        cursor: pointer;
+        font-size: 15px;
+        /* gap: 35px; */
+        margin-right: 35px;
+      }
+
+      > span:first-of-type {
+        color: var(--color-light-s);
+        text-decoration: underline var(--color-primary) 3px;
+        text-underline-offset: 10px;
+      }
+
+      > span:last-of-type {
+        margin-right: 0px;
+      }
     }
   }
+
   .textPuppy {
     display: flex;
     justify-content: space-evenly;
@@ -66,12 +100,16 @@
         color: var(--color-light-xl);
         font-family: Georgia, "Times New Roman", Times, serif;
         font-weight: 100;
+        font-size: 44px;
+        line-height: 130%;
         width: 310px;
       }
 
       span {
         color: var(--color-dark-s);
         font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        line-height: 160%;
       }
 
       button {
@@ -82,6 +120,12 @@
         color: var(--color-dark-3xl);
         font-family: Georgia, "Times New Roman", Times, serif;
         border: 0px;
+        font-size: 17px;
+        line-height: 130%;
+      }
+
+      button:hover {
+        cursor: pointer;
       }
     }
   }
