@@ -7,6 +7,7 @@
   --color-light-xl: rgba(255, 255, 255, 1);
   --color-light-l: #f6f6f6;
   --color-light-s: #fafafa;
+  --color-dark-m: #b2b2b2;
   --color-dark-s: rgba(205, 205, 205, 1);
   --color-dark-l: #545454;
   --color-dark-xl: #4c4c4c;
@@ -344,6 +345,92 @@
           margin-top: 30px;
         }
       }
+    }
+  }
+}
+
+.donation {
+  background-color: var(--color-light-l);
+  width: 1280px;
+  height: 462px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .donationContent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      margin-right: 30px;
+    }
+
+    /* > div:first-of-type {
+      gap: 20px;
+    } */
+
+    div > * {
+      margin-bottom: 20px;
+    }
+
+    div h3 {
+      color: var(--color-dark-l);
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-weight: 400;
+      font-size: 35px;
+      line-height: 130%;
+      letter-spacing: 6%;
+      width: 300px;
+      height: 90px;
+    }
+
+    div h5 {
+      color: var(--color-dark-l);
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 110%;
+      letter-spacing: 6%;
+    }
+
+    div > div:first-of-type {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      /* gap: 15px; */
+      padding: 10px 15px;
+      background-color: var(--color-primary);
+      width: 340px;
+      height: 25px;
+      border-radius: 9px;
+
+      img {
+        margin-bottom: 0px;
+      }
+
+      span {
+        color: var(--color-dark-l);
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 115%;
+        letter-spacing: 6%;
+        margin-bottom: 0px;
+      }
+    }
+
+    div p {
+      color: var(--color-dark-m);
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0px;
+      width: 380px;
+      height: 72px;
     }
   }
 }
